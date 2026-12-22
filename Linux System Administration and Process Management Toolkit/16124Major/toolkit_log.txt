@@ -1,0 +1,8 @@
+[2026-12-22 01:04:59] Module 1: System information displayed
+[2026-12-22 01:30:51] Module 2: Listed running processes
+[2026-12-22 01:33:39] Module 2: Searched process firefox
+[2026-12-22 01:34:35] Module 2: Terminated PID 20705
+[2026-12-22 01:35:13] Module 4: fork() demonstration
+[2026-12-22 01:37:38] Module 4: fork() demonstration
+[2026-12-22 01:38:04] Module 5: exec() demonstration
+[2026-12-22 01:38:52] Module 6: Synchronization demonstration
